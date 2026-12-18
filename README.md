@@ -174,6 +174,7 @@ Traditional OCR struggles heavily with Japanese vertical text, furigana (ruby ch
 Tools for quantitative analysis, financial data, and official government statistics.
 
 *   [e-Stat API](https://www.e-stat.go.jp/en/api) - The official portal and API for Japanese government statistics (population, labor, economy).
+*   [Japan Green Tea Production & Trade Dataset (1926–2026)](https://github.com/carrabre/japanese-tea-production-data) - CC BY 4.0 CSV/JSON dataset and Frictionless Data Package compiled from official MAFF Crop Statistics and MOF Trade Statistics (100 years of tea production, prefecture tencha output, Kyoto auction ratios, and monthly powdered exports) with a Colab notebook.
 *   [J-Quants API](https://github.com/J-Quants/jquants-api-client-python) - Financial market data provided by the Japan Exchange Group (JPX) for algorithmic trading and analysis.
 *   [kabukit](https://github.com/daizutabi/kabukit) - A high-performance toolkit that simplifies data access for both J-Quants and EDINET (financial disclosure) APIs.
 
