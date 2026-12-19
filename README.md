@@ -176,6 +176,7 @@ Tools for quantitative analysis, financial data, and official government statist
 *   [e-Stat API](https://www.e-stat.go.jp/en/api) - The official portal and API for Japanese government statistics (population, labor, economy).
 *   [J-Quants API](https://github.com/J-Quants/jquants-api-client-python) - Financial market data provided by the Japan Exchange Group (JPX) for algorithmic trading and analysis.
 *   [kabukit](https://github.com/daizutabi/kabukit) - A high-performance toolkit that simplifies data access for both J-Quants and EDINET (financial disclosure) APIs.
+*   [Tokyo Condo Explorer](https://github.com/japandigitalworks/tokyo-condo-explorer) - Free 1,000-record sample and Python analysis code for used-condominium transactions in Tokyo's 23 wards, derived from Japan MLIT open data; the publisher also offers a paid full dataset of 78,601 records.
 
 ## E-Commerce & Payments
 Gateways and APIs for processing transactions in the Japanese market.
